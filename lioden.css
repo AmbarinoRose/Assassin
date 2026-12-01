@@ -1,0 +1,51 @@
+/* =========================================================
+   LIODEN DEN CSS - BLACK / GREY / RED
+   Background: https://iili.io/oC69YNa.png
+   Preserves original HTML spacing & structure (no <br> added)
+   ========================================================= */
+
+body {
+  background-color: #111113;
+  background-image: url("https://iili.io/oC69YNa.png");
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: #e4e4e7;
+}
+
+/* Main content backing so text and boxes read cleanly over the background */
+.main {
+  background-color: rgba(16, 16, 19, 0.72);
+  border-radius: 6px;
+}
+
+/* Outer boxes */
+.box1 {
+  background-color: rgba(20, 20, 24, 0.84);
+  border: 1px solid #5a161b;
+  border-radius: 6px;
+  padding: 14px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+/* Inner boxes */
+.box2 {
+  background-color: rgba(30, 30, 35, 0.88);
+  border: 1px solid #383840;
+  border-left: 3px solid #c91c28;
+  border-radius: 5px;
+  padding: 12px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Subtle red accents on links and headers */
+a {
+  color: #e63946;
+}
+
+a:hover {
+  color: #ff7582;
+}
